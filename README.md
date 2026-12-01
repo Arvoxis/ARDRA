@@ -15,18 +15,17 @@
 
 ## About
 
-ARDRA is a college-level ideathon where participants pitch innovative solutions to real-world problems. This repository contains the official event website — built to inform participants, showcase the event schedule, and handle registrations.
+ARDRA is a college ideathon on drones for wildlife conservation. This repository holds the event's one-page website, which introduces the event, lays out the problem statements and gives the date, venue and format.
 
 ---
 
-## Features
+## Sections
 
-- Themed landing page with event branding
-- Event schedule and timeline
-- Problem statements / tracks display
-- Team registration section
-- Responsive design — works on mobile and desktop
-- Social media and contact links
+- **Hero**: event branding and call to action
+- **About**: the four themes: real-time intelligence, advanced systems, collaborative innovation, conservation focus
+- **Problem statements**: smart environmental monitoring with drones; anti-poaching surveillance and sustainable drone design
+- **Event details**: date, venue, format and theme
+- Responsive layout for mobile and desktop
 
 ---
 
@@ -59,15 +58,6 @@ ARDRA/
     ├── style.css     # Styling
     └── script.js     # Interactivity
 ```
-
----
-
-## Live Demo
-
-To deploy on GitHub Pages:
-1. Go to repo **Settings → Pages**
-2. Set source to `main` branch, folder `/ARDRA`
-3. Your site will be live at `https://arvoxis.github.io/ARDRA`
 
 ---
 
